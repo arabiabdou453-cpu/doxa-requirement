@@ -1,0 +1,15 @@
+# secrets and local env (keep the template)
+.env
+.env*
+!.env.example
+
+# local data
+app.db
+uploads/
+chroma/
+
+# tooling
+__pycache__/
+.venv/
+.pytest_cache/
+.vercel/
